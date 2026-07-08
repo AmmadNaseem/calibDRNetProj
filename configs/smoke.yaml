@@ -1,0 +1,66 @@
+seed: 42
+num_classes: 5
+
+model:
+  name: efficientnet_b0
+
+paths:
+  dataset_root: ../aptos2019-blindness-detection
+  train_csv: ../aptos2019-blindness-detection/train.csv
+  train_images: ../aptos2019-blindness-detection/train_images
+  output_dir: outputs_smoke
+
+split:
+  train_size: 0.70
+  val_size: 0.10
+  test_size: 0.20
+
+image:
+  size: 128
+  clahe: true
+  clahe_clip_limit: 2.0
+  clahe_tile_grid_size: 8
+  crop_black: true
+  coarse_dropout: true
+
+training:
+  epochs: 1
+  batch_size: 2
+  num_workers: 0
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  mixed_precision: false
+  pretrained: false
+  early_stopping_patience: 1
+  weighted_sampler: true
+  coral_weighted_sampler: false
+  coral_loss_pos_weight: true
+  save_every_epoch: true
+  label_smoothing: 0.05
+  lr_scheduler: true
+  warmup_epochs: 0
+  ordinal_loss: ord_cal
+  max_train_batches: 2
+  max_val_batches: 2
+  max_eval_batches: 2
+
+ord_cal:
+  margin: 0.1
+  monotonic_weight: 0.1
+  margin_weight: 0.05
+  smoothness_weight: 0.05
+
+calibration:
+  n_bins: 5
+  max_iter: 20
+  method: clincal
+
+uncertainty:
+  distance_threshold: 0.70
+
+evaluation:
+  tta: true
+
+clinical:
+  reliable_confidence_threshold: 0.80
+  uncertain_confidence_threshold: 0.70

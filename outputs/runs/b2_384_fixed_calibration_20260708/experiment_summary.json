@@ -1,0 +1,73 @@
+{
+  "run_id": "b2_384_fixed_calibration_20260708",
+  "archived_at": "2026-07-08T15:31:08",
+  "config": "configs/default.yaml",
+  "output_dir": "E:\\AamadNaseem\\MSAIEngineering\\1_SemesterSpring2026\\AI_in_Healthcare\\Projects\\CalibDRNet-Repo\\calibDRNetProj\\outputs",
+  "model": "efficientnet_b2",
+  "image_size": 384,
+  "epochs": 40,
+  "batch_size": 6,
+  "learning_rate": 0.0003,
+  "metrics": [
+    {
+      "run_id": "b2_384_fixed_calibration_20260708",
+      "timestamp": "2026-07-08T15:31:08",
+      "model": "efficientnet_b2",
+      "image_size": 384,
+      "experiment": "ce_calibrated",
+      "accuracy": 0.859481582537517,
+      "macro_f1": 0.6979150178489462,
+      "qwk": 0.9188026399951402,
+      "ece": 0.08612197275701683,
+      "mce": 0.6747011244297028,
+      "brier_score": 0.22326903810172483,
+      "large_error_rate_abs_ge_3": 0.001364256480218281,
+      "opposite_extreme_error_rate": 0.0
+    },
+    {
+      "run_id": "b2_384_fixed_calibration_20260708",
+      "timestamp": "2026-07-08T15:31:08",
+      "model": "efficientnet_b2",
+      "image_size": 384,
+      "experiment": "ce_calibrated_thresholded",
+      "accuracy": 0.8485675306957708,
+      "macro_f1": 0.6903063705466679,
+      "qwk": 0.9295715006538791,
+      "ece": 0.08612197275701683,
+      "mce": 0.6747011244297028,
+      "brier_score": 0.22326903810172483,
+      "large_error_rate_abs_ge_3": 0.001364256480218281,
+      "opposite_extreme_error_rate": 0.0
+    },
+    {
+      "run_id": "b2_384_fixed_calibration_20260708",
+      "timestamp": "2026-07-08T15:31:08",
+      "model": "efficientnet_b2",
+      "image_size": 384,
+      "experiment": "coral_calibrated",
+      "accuracy": 0.8021828103683493,
+      "macro_f1": 0.47152659058211854,
+      "qwk": 0.9016065185340316,
+      "ece": 0.10809160128622072,
+      "mce": 0.5244556665420532,
+      "brier_score": 0.2955927814893277,
+      "large_error_rate_abs_ge_3": 0.0,
+      "opposite_extreme_error_rate": 0.0
+    },
+    {
+      "run_id": "b2_384_fixed_calibration_20260708",
+      "timestamp": "2026-07-08T15:31:08",
+      "model": "efficientnet_b2",
+      "image_size": 384,
+      "experiment": "coral_calibrated_thresholded",
+      "accuracy": 0.8171896316507503,
+      "macro_f1": 0.6565514087768517,
+      "qwk": 0.9185992092675923,
+      "ece": 0.10809160128622072,
+      "mce": 0.5244556665420532,
+      "brier_score": 0.2955927814893277,
+      "large_error_rate_abs_ge_3": 0.001364256480218281,
+      "opposite_extreme_error_rate": 0.0
+    }
+  ]
+}

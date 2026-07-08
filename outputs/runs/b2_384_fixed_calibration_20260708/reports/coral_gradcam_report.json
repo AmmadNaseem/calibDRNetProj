@@ -1,0 +1,256 @@
+{
+  "gradcam_examples": [
+    {
+      "image_id": "00e4ddff966a",
+      "true_grade": 2,
+      "predicted_grade": 0,
+      "confidence": 0.297909677028656,
+      "top2_predictions": [
+        {
+          "grade": 0,
+          "probability": 0.297909677028656
+        },
+        {
+          "grade": 1,
+          "probability": 0.2219880372285843
+        }
+      ],
+      "gradcam_path": "E:\\AamadNaseem\\MSAIEngineering\\1_SemesterSpring2026\\AI_in_Healthcare\\Projects\\CalibDRNet-Repo\\calibDRNetProj\\outputs\\gradcam\\00e4ddff966a_coral.png",
+      "explanation": "The model grades this image as No DR with 30% calibrated confidence, consistent with no visible signs of diabetic retinopathy. Its decision is driven by tightly focused attention on the upper-right region and upper-center region, which is where the Grad-CAM heatmap is most active. The next most likely grade is Mild NPDR at 22% (close), so the two grades are worth comparing. For trust, the confidence is low, so this prediction is uncertain. Recommended action: Expert review needed before any clinical action.",
+      "calibration_status": "UNCERTAIN",
+      "recommendation": "Expert review needed before any clinical action.",
+      "urgency": "review"
+    },
+    {
+      "image_id": "0180bfa26c0b",
+      "true_grade": 2,
+      "predicted_grade": 4,
+      "confidence": 0.3505074083805084,
+      "top2_predictions": [
+        {
+          "grade": 4,
+          "probability": 0.3505074083805084
+        },
+        {
+          "grade": 3,
+          "probability": 0.2508113384246826
+        }
+      ],
+      "gradcam_path": "E:\\AamadNaseem\\MSAIEngineering\\1_SemesterSpring2026\\AI_in_Healthcare\\Projects\\CalibDRNet-Repo\\calibDRNetProj\\outputs\\gradcam\\0180bfa26c0b_coral.png",
+      "explanation": "The model grades this image as Proliferative DR with 35% calibrated confidence, consistent with signs of advanced, sight-threatening proliferative disease. Its decision is driven by tightly focused attention on the central macular region and upper-left region, which is where the Grad-CAM heatmap is most active. The next most likely grade is Severe NPDR at 25% (close), so the two grades are worth comparing. For trust, the confidence is low, so this prediction is uncertain. Recommended action: Expert review needed before any clinical action.",
+      "calibration_status": "UNCERTAIN",
+      "recommendation": "Expert review needed before any clinical action.",
+      "urgency": "review"
+    },
+    {
+      "image_id": "01f7bb8be950",
+      "true_grade": 0,
+      "predicted_grade": 0,
+      "confidence": 0.9994235038757324,
+      "top2_predictions": [
+        {
+          "grade": 0,
+          "probability": 0.9994235038757324
+        },
+        {
+          "grade": 1,
+          "probability": 0.000251586374361068
+        }
+      ],
+      "gradcam_path": "E:\\AamadNaseem\\MSAIEngineering\\1_SemesterSpring2026\\AI_in_Healthcare\\Projects\\CalibDRNet-Repo\\calibDRNetProj\\outputs\\gradcam\\01f7bb8be950_coral.png",
+      "explanation": "The model grades this image as No DR with 100% calibrated confidence, consistent with no visible signs of diabetic retinopathy. Its decision is driven by tightly focused attention on the upper-right region and middle-right region, which is where the Grad-CAM heatmap is most active. For trust, the calibrated confidence is in the reliable range. Recommended action: Routine screening follow-up.",
+      "calibration_status": "RELIABLE",
+      "recommendation": "Routine screening follow-up.",
+      "urgency": "routine"
+    },
+    {
+      "image_id": "0318598cfd16",
+      "true_grade": 4,
+      "predicted_grade": 2,
+      "confidence": 0.22430987656116486,
+      "top2_predictions": [
+        {
+          "grade": 2,
+          "probability": 0.22430987656116486
+        },
+        {
+          "grade": 3,
+          "probability": 0.21580550074577332
+        }
+      ],
+      "gradcam_path": "E:\\AamadNaseem\\MSAIEngineering\\1_SemesterSpring2026\\AI_in_Healthcare\\Projects\\CalibDRNet-Repo\\calibDRNetProj\\outputs\\gradcam\\0318598cfd16_coral.png",
+      "explanation": "The model grades this image as Moderate NPDR with 22% calibrated confidence, consistent with more numerous microaneurysms, dot/blot hemorrhages, or exudates. Its decision is driven by tightly focused attention on the lower-center region and central macular region, which is where the Grad-CAM heatmap is most active. The next most likely grade is Severe NPDR at 22% (close), so the two grades are worth comparing. For trust, the confidence is low, so this prediction is uncertain. Recommended action: Expert review needed before any clinical action.",
+      "calibration_status": "UNCERTAIN",
+      "recommendation": "Expert review needed before any clinical action.",
+      "urgency": "review"
+    },
+    {
+      "image_id": "032d7b0b4bf6",
+      "true_grade": 2,
+      "predicted_grade": 0,
+      "confidence": 0.2900535762310028,
+      "top2_predictions": [
+        {
+          "grade": 0,
+          "probability": 0.2900535762310028
+        },
+        {
+          "grade": 1,
+          "probability": 0.22091138362884521
+        }
+      ],
+      "gradcam_path": "E:\\AamadNaseem\\MSAIEngineering\\1_SemesterSpring2026\\AI_in_Healthcare\\Projects\\CalibDRNet-Repo\\calibDRNetProj\\outputs\\gradcam\\032d7b0b4bf6_coral.png",
+      "explanation": "The model grades this image as No DR with 29% calibrated confidence, consistent with no visible signs of diabetic retinopathy. Its decision is driven by moderately focused attention on the middle-right region and lower-center region, which is where the Grad-CAM heatmap is most active. The next most likely grade is Mild NPDR at 22% (close), so the two grades are worth comparing. For trust, the confidence is low, so this prediction is uncertain. Recommended action: Expert review needed before any clinical action.",
+      "calibration_status": "UNCERTAIN",
+      "recommendation": "Expert review needed before any clinical action.",
+      "urgency": "review"
+    },
+    {
+      "image_id": "0369f3efe69b",
+      "true_grade": 1,
+      "predicted_grade": 0,
+      "confidence": 0.2545000910758972,
+      "top2_predictions": [
+        {
+          "grade": 0,
+          "probability": 0.2545000910758972
+        },
+        {
+          "grade": 2,
+          "probability": 0.2182481437921524
+        }
+      ],
+      "gradcam_path": "E:\\AamadNaseem\\MSAIEngineering\\1_SemesterSpring2026\\AI_in_Healthcare\\Projects\\CalibDRNet-Repo\\calibDRNetProj\\outputs\\gradcam\\0369f3efe69b_coral.png",
+      "explanation": "The model grades this image as No DR with 25% calibrated confidence, consistent with no visible signs of diabetic retinopathy. Its decision is driven by tightly focused attention on the central macular region and upper-center region, which is where the Grad-CAM heatmap is most active. The next most likely grade is Moderate NPDR at 22% (close), so the two grades are worth comparing. For trust, the confidence is low, so this prediction is uncertain. Recommended action: Expert review needed before any clinical action.",
+      "calibration_status": "UNCERTAIN",
+      "recommendation": "Expert review needed before any clinical action.",
+      "urgency": "review"
+    },
+    {
+      "image_id": "059bc89df7f4",
+      "true_grade": 1,
+      "predicted_grade": 2,
+      "confidence": 0.2240172177553177,
+      "top2_predictions": [
+        {
+          "grade": 2,
+          "probability": 0.2240172177553177
+        },
+        {
+          "grade": 0,
+          "probability": 0.21707989275455475
+        }
+      ],
+      "gradcam_path": "E:\\AamadNaseem\\MSAIEngineering\\1_SemesterSpring2026\\AI_in_Healthcare\\Projects\\CalibDRNet-Repo\\calibDRNetProj\\outputs\\gradcam\\059bc89df7f4_coral.png",
+      "explanation": "The model grades this image as Moderate NPDR with 22% calibrated confidence, consistent with more numerous microaneurysms, dot/blot hemorrhages, or exudates. Its decision is driven by tightly focused attention on the lower-right region and upper-left region, which is where the Grad-CAM heatmap is most active. The next most likely grade is No DR at 22% (close), so the two grades are worth comparing. For trust, the confidence is low, so this prediction is uncertain. Recommended action: Expert review needed before any clinical action.",
+      "calibration_status": "UNCERTAIN",
+      "recommendation": "Expert review needed before any clinical action.",
+      "urgency": "review"
+    },
+    {
+      "image_id": "07083738b75e",
+      "true_grade": 2,
+      "predicted_grade": 0,
+      "confidence": 0.26187512278556824,
+      "top2_predictions": [
+        {
+          "grade": 0,
+          "probability": 0.26187512278556824
+        },
+        {
+          "grade": 2,
+          "probability": 0.21665500104427338
+        }
+      ],
+      "gradcam_path": "E:\\AamadNaseem\\MSAIEngineering\\1_SemesterSpring2026\\AI_in_Healthcare\\Projects\\CalibDRNet-Repo\\calibDRNetProj\\outputs\\gradcam\\07083738b75e_coral.png",
+      "explanation": "The model grades this image as No DR with 26% calibrated confidence, consistent with no visible signs of diabetic retinopathy. Its decision is driven by tightly focused attention on the central macular region and middle-right region, which is where the Grad-CAM heatmap is most active. The next most likely grade is Moderate NPDR at 22% (close), so the two grades are worth comparing. For trust, the confidence is low, so this prediction is uncertain. Recommended action: Expert review needed before any clinical action.",
+      "calibration_status": "UNCERTAIN",
+      "recommendation": "Expert review needed before any clinical action.",
+      "urgency": "review"
+    },
+    {
+      "image_id": "07419eddd6be",
+      "true_grade": 2,
+      "predicted_grade": 2,
+      "confidence": 0.2247379869222641,
+      "top2_predictions": [
+        {
+          "grade": 2,
+          "probability": 0.2247379869222641
+        },
+        {
+          "grade": 3,
+          "probability": 0.21164800226688385
+        }
+      ],
+      "gradcam_path": "E:\\AamadNaseem\\MSAIEngineering\\1_SemesterSpring2026\\AI_in_Healthcare\\Projects\\CalibDRNet-Repo\\calibDRNetProj\\outputs\\gradcam\\07419eddd6be_coral.png",
+      "explanation": "The model grades this image as Moderate NPDR with 22% calibrated confidence, consistent with more numerous microaneurysms, dot/blot hemorrhages, or exudates. Its decision is driven by moderately focused attention on the lower-center region and central macular region, which is where the Grad-CAM heatmap is most active. The next most likely grade is Severe NPDR at 21% (close), so the two grades are worth comparing. For trust, the confidence is low, so this prediction is uncertain. Recommended action: Expert review needed before any clinical action.",
+      "calibration_status": "UNCERTAIN",
+      "recommendation": "Expert review needed before any clinical action.",
+      "urgency": "review"
+    },
+    {
+      "image_id": "07596907347b",
+      "true_grade": 0,
+      "predicted_grade": 0,
+      "confidence": 0.9787417054176331,
+      "top2_predictions": [
+        {
+          "grade": 0,
+          "probability": 0.9787417054176331
+        },
+        {
+          "grade": 1,
+          "probability": 0.009285412728786469
+        }
+      ],
+      "gradcam_path": "E:\\AamadNaseem\\MSAIEngineering\\1_SemesterSpring2026\\AI_in_Healthcare\\Projects\\CalibDRNet-Repo\\calibDRNetProj\\outputs\\gradcam\\07596907347b_coral.png",
+      "explanation": "The model grades this image as No DR with 98% calibrated confidence, consistent with no visible signs of diabetic retinopathy. Its decision is driven by tightly focused attention on the upper-right region and lower-left region, which is where the Grad-CAM heatmap is most active. For trust, the calibrated confidence is in the reliable range. Recommended action: Routine screening follow-up.",
+      "calibration_status": "RELIABLE",
+      "recommendation": "Routine screening follow-up.",
+      "urgency": "routine"
+    },
+    {
+      "image_id": "0773a1c326ad",
+      "true_grade": 0,
+      "predicted_grade": 0,
+      "confidence": 0.9948803186416626,
+      "top2_predictions": [
+        {
+          "grade": 0,
+          "probability": 0.9948803186416626
+        },
+        {
+          "grade": 1,
+          "probability": 0.002236352302134037
+        }
+      ],
+      "gradcam_path": "E:\\AamadNaseem\\MSAIEngineering\\1_SemesterSpring2026\\AI_in_Healthcare\\Projects\\CalibDRNet-Repo\\calibDRNetProj\\outputs\\gradcam\\0773a1c326ad_coral.png",
+      "explanation": "The model grades this image as No DR with 99% calibrated confidence, consistent with no visible signs of diabetic retinopathy. Its decision is driven by tightly focused attention on the lower-left region and upper-left region, which is where the Grad-CAM heatmap is most active. For trust, the calibrated confidence is in the reliable range. Recommended action: Routine screening follow-up.",
+      "calibration_status": "RELIABLE",
+      "recommendation": "Routine screening follow-up.",
+      "urgency": "routine"
+    },
+    {
+      "image_id": "07929d32b5b3",
+      "true_grade": 1,
+      "predicted_grade": 0,
+      "confidence": 0.3302120268344879,
+      "top2_predictions": [
+        {
+          "grade": 0,
+          "probability": 0.3302120268344879
+        },
+        {
+          "grade": 1,
+          "probability": 0.22443830966949463
+        }
+      ],
+      "gradcam_path": "E:\\AamadNaseem\\MSAIEngineering\\1_SemesterSpring2026\\AI_in_Healthcare\\Projects\\CalibDRNet-Repo\\calibDRNetProj\\outputs\\gradcam\\07929d32b5b3_coral.png",
+      "explanation": "The model grades this image as No DR with 33% calibrated confidence, consistent with no visible signs of diabetic retinopathy. Its decision is driven by moderately focused attention on the lower-center region and middle-right region, which is where the Grad-CAM heatmap is most active. The next most likely grade is Mild NPDR at 22% (close), so the two grades are worth comparing. For trust, the confidence is low, so this prediction is uncertain. Recommended action: Expert review needed before any clinical action.",
+      "calibration_status": "UNCERTAIN",
+      "recommendation": "Expert review needed before any clinical action.",
+      "urgency": "review"
+    }
+  ]
+}
